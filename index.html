@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Training Like Zyzz</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <h1 class="logo">
+      Training Like Zyzz
+    </h1>
+
+    <nav class="menu">
+      <a href="#">Dashboard</a>
+      <a href="#">Meus Treinos</a>
+    </nav>
+
+  </aside>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main-content">
+
+    <!-- HEADER -->
+    <header class="header">
+
+      <div>
+        <h2>Create Your Workout Split</h2>
+        <p>Build your aesthetic routine.</p>
+      </div>
+
+    </header>
+
+    <!-- SELEÇÃO DE DIAS -->
+    <section class="setup-section">
+
+      <h3>Quantos dias você treina por semana?</h3>
+
+      <div class="days-buttons">
+
+        <button class="day-btn" data-days="3">3 Dias</button>
+
+        <button class="day-btn" data-days="4">4 Dias</button>
+
+        <button class="day-btn" data-days="5">5 Dias</button>
+
+        <button class="day-btn" data-days="6">6 Dias</button>
+
+        <button class="day-btn" data-days="7">7 Dias</button>
+
+      </div>
+
+    </section>
+
+    <button id="save-pdf-btn">
+  Salvar Ficha em PDF
+</button>
+
+    <!-- ÁREA DOS TREINOS -->
+    <section id="workouts-container">
+
+      <!--
+        O JavaScript vai gerar os treinos aqui
+      -->
+
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
